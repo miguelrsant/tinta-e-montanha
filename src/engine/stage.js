@@ -6,7 +6,7 @@ import { mistSprite, drawMist, paperTexture, drawFlock, horse, figure, makeParti
 
 const { W, H, canvas, rng, ship } = Ink;
 const ease = (x) => 1 - Math.pow(1 - Math.max(0, Math.min(1, x)), 3);
-const TRANSITION = 3.2;
+const TRANSITION = 1.8;
 
 function valueNoise2D(w, h, seed) {
   const r = rng(seed), out = new Float32Array(w * h);

@@ -34,7 +34,7 @@ function Equalizer({ music, on }) {
 }
 
 // distância de rolagem entre uma tela e a próxima, em alturas de tela
-const STEP = 1.6;
+const STEP = 2.4;
 
 export default function App() {
   const canvasRef = useRef(null);
