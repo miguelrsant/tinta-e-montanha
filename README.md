@@ -40,6 +40,7 @@ Oito capítulos, cada um com a sua pintura animada e o seu arranjo musical: a pa
 | Palco | `src/engine/stage.js` | Pintura em tela cheia, câmera com aproximação lenta e parallax do mouse, árvores ao vento, camadas que sobem da névoa, reflexo na água e a transição entre pinturas: uma máscara de ruído que faz a nova cena se espalhar como tinta no papel. |
 | Música | `src/engine/music.js` | Trilha original em Web Audio: Ré pentatônico, 81 BPM, guzheng sintetizado por Karplus-Strong (com glissandos e notas puxadas), flauta *dizi* com deslizes, vibrato e sopro, pad de cordas, tambor *tanggu* e gongo. O arranjo muda a cada capítulo. |
 | História | `src/story.js` | Os textos. A palavra entre `*asteriscos*` vira o destaque em itálico âmbar. |
+| SEO e agentes | `seo/`, `middleware.js`, `vercel.json` | Metadados, JSON-LD, páginas Sobre, Contato e Privacidade, 404 e o site em Markdown para agentes de IA (veja `seo/README.md`). |
 | Interface | `src/App.jsx`, `src/index.css` | React. Rolagem por capítulos, teclado (↑ ↓ espaço), "modo filme" que avança a cada 4 compassos da música. |
 
 ## Design system

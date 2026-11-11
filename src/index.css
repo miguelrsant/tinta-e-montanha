@@ -255,6 +255,9 @@ em { font-style: italic; color: var(--amber); }
 .foot .link:hover { color: var(--amber); }
 .count { color: var(--muted); letter-spacing: 0.2em; }
 .progress { height: 1px; background: var(--line); margin-top: 12px; overflow: hidden; }
+.made { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 18px; margin: 12px 0 0; font-family: var(--mono); font-size: 11px; letter-spacing: 0.08em; color: var(--ink-soft); }
+.made a { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; padding: 4px 0; }
+.made a:hover { color: var(--amber); text-decoration-color: var(--amber); }
 .progress i { display: block; height: 100%; background: var(--teal); transform-origin: left; transition: transform 1.2s var(--ease); }
 
 .dots {

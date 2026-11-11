@@ -211,6 +211,16 @@ export default function App() {
             <span className="count">{chapter === 0 ? '—' : `${ROMAN[chapter]} / VIII`}</span>
           </footer>
           <div className="progress"><i style={{ transform: `scaleX(${chapter / (STORY.length - 1)})` }} /></div>
+          {(ch.cover || ch.final) && (
+            <p className="made">
+              <span>site desenvolvido por <a href="https://miguelrsant.com.br" target="_blank" rel="noopener">Miguel Angelo</a></span>
+              <a href="https://www.instagram.com/miguelrsant/" target="_blank" rel="noopener">instagram</a>
+              <a href="https://github.com/miguelrsant/tinta-e-montanha" target="_blank" rel="noopener">github</a>
+              <a href="/sobre">sobre</a>
+              <a href="/contato">contato</a>
+              <a href="/privacidade">privacidade</a>
+            </p>
+          )}
         </div>
 
         <nav className="dots" aria-label="Capítulos">
