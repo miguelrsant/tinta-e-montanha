@@ -65,7 +65,10 @@ Extraído do vídeo de referência:
 npm install
 npm run dev      # http://localhost:5173
 npm run build    # gera dist/
+npm run preview  # abre o build localmente
 ```
+
+Use `npm run lint` para verificar o código e `npm run test:agents` para rodar os testes das páginas em Markdown.
 
 O som só começa depois de um clique (regra dos navegadores). Use **assistir com música** para o modo filme ou **ler no meu ritmo** para rolar sozinho.
 
